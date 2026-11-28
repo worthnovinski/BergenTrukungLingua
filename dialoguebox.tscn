@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://4coh0p8npl28"]
+
+[ext_resource type="Script" uid="uid://dht11dp32ebqp" path="res://dialoguebox.gd" id="1_ucols"]
+[ext_resource type="Texture2D" uid="uid://la11o8q6vo01" path="res://Portraits/32x32/cfr2156961029faws3.png" id="2_jd132"]
+[ext_resource type="Texture2D" uid="uid://ctssn7exg8yt0" path="res://NineSlice/dialog_wood_144x144_3x.png" id="2_mdumd"]
+[ext_resource type="Texture2D" uid="uid://dl1m8ybpxt58g" path="res://NineSlice/choice_bar_48x16.png" id="3_vxldb"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1605704785]
+script = ExtResource("1_ucols")
+guide_portrait = ExtResource("2_jd132")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=976111246]
+texture_filter = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -162.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("2_mdumd")
+patch_margin_left = 32
+patch_margin_top = 32
+patch_margin_right = 32
+patch_margin_bottom = 32
+
+[node name="DialogueText" type="RichTextLabel" parent="NinePatchRect" unique_id=984272811]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.023000002
+anchor_right = 0.023000002
+offset_left = 95.504
+offset_top = 11.0
+offset_right = 1114.504
+offset_bottom = 115.0
+bbcode_enabled = true
+
+[node name="NameLabel" type="Label" parent="NinePatchRect" unique_id=26901991]
+layout_mode = 0
+offset_left = 4.0
+offset_top = -24.0
+offset_right = 121.0
+offset_bottom = 17.0
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="NinePatchRect" unique_id=1094244765]
+layout_mode = 0
+offset_left = 743.0
+offset_top = -49.0
+offset_right = 1142.0
+offset_bottom = -9.0
+
+[node name="HoverToolTip" type="PanelContainer" parent="NinePatchRect" unique_id=1271088669]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.013
+anchor_top = -0.305
+anchor_right = 0.013
+anchor_bottom = -0.305
+offset_left = -0.97599983
+offset_top = -1.9599991
+offset_right = 39.024002
+offset_bottom = 38.04
+
+[node name="HoverLabel" type="Label" parent="NinePatchRect/HoverToolTip" unique_id=530586764]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/HoverToolTip/HoverLabel" unique_id=470611692]
+z_index = -1
+layout_mode = 0
+offset_top = -8.0
+offset_right = 40.0
+offset_bottom = 32.0
+texture = ExtResource("3_vxldb")
+expand_mode = 2
+flip_h = true
+
+[node name="Portrait" type="TextureRect" parent="NinePatchRect" unique_id=1308600199]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 11.000001
+offset_top = 11.0
+offset_right = 1265.0
+offset_bottom = 1227.0
+scale = Vector2(0.085, 0.085)
+texture = ExtResource("2_jd132")

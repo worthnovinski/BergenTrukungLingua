@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b4ckvnirpbxt2"]
+
+[ext_resource type="PackedScene" uid="uid://32gt31u8jl5k" path="res://arthur.tscn" id="1_3hls8"]
+[ext_resource type="PackedScene" uid="uid://dlptycwr54hsc" path="res://teve.tscn" id="2_hbghi"]
+[ext_resource type="PackedScene" uid="uid://4coh0p8npl28" path="res://dialoguebox.tscn" id="3_hn12h"]
+[ext_resource type="PackedScene" uid="uid://mptqqma881d7" path="res://Lexicon.tscn" id="4_ihfcg"]
+
+[sub_resource type="TileSet" id="TileSet_eh0kw"]
+
+[node name="Node2D" type="Node2D" unique_id=1489498739]
+
+[node name="CharacterBody2D2" parent="." unique_id=1776080147 node_paths=PackedStringArray("dialogue_box") instance=ExtResource("1_3hls8")]
+position = Vector2(1, 6)
+dialogue_box = NodePath("../CanvasLayer")
+
+[node name="RayCast2D" type="RayCast2D" parent="CharacterBody2D2" unique_id=83960551]
+position = Vector2(-1, -6)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="CharacterBody2D2/RayCast2D" unique_id=435860017]
+tile_set = SubResource("TileSet_eh0kw")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=363710813]
+position = Vector2(1, 6)
+zoom = Vector2(8, 8)
+
+[node name="StaticBody2D" parent="." unique_id=162936674 instance=ExtResource("2_hbghi")]
+position = Vector2(1, -24)
+
+[node name="CanvasLayer" parent="." unique_id=1605704785 instance=ExtResource("3_hn12h")]
+
+[node name="CanvasLayer2" parent="." unique_id=869645673 instance=ExtResource("4_ihfcg")]

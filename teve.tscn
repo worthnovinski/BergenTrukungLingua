@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dlptycwr54hsc"]
+
+[ext_resource type="Texture2D" uid="uid://bbkanx62bdv60" path="res://assets/Sprites/npcs/shepherd/shepherd_idle_down_strip_2f.png" id="1_h4w6u"]
+[ext_resource type="Script" uid="uid://bswsumh1currv" path="res://teve.gd" id="1_jjral"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jjral"]
+size = Vector2(16, 17)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=162936674]
+script = ExtResource("1_jjral")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=855025608]
+position = Vector2(-1, -0.5)
+shape = SubResource("RectangleShape2D_jjral")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=943819210]
+texture_filter = 1
+texture = ExtResource("1_h4w6u")
+hframes = 2
