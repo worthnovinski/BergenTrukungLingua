@@ -1,0 +1,162 @@
+{
+ "dialog_light_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "dialog_light_00",
+    "dialog_light_01",
+    "dialog_light_02"
+   ],
+   [
+    "dialog_light_10",
+    "dialog_light_11",
+    "dialog_light_12"
+   ],
+   [
+    "dialog_light_20",
+    "dialog_light_21",
+    "dialog_light_22"
+   ]
+  ],
+  "scaled_3x": "dialog_light_144x144_3x.png"
+ },
+ "dialog_dark_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "dialog_dark_00",
+    "dialog_dark_01",
+    "dialog_dark_02"
+   ],
+   [
+    "dialog_dark_10",
+    "dialog_dark_11",
+    "dialog_dark_12"
+   ],
+   [
+    "dialog_dark_20",
+    "dialog_dark_21",
+    "dialog_dark_22"
+   ]
+  ],
+  "scaled_3x": "dialog_dark_144x144_3x.png"
+ },
+ "dialog_wood_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "tiles": [
+   [
+    "dialog_wood_00",
+    "dialog_wood_01",
+    "dialog_wood_02"
+   ],
+   [
+    "dialog_wood_10",
+    "dialog_wood_11",
+    "dialog_wood_12"
+   ],
+   [
+    "dialog_wood_20",
+    "dialog_wood_21",
+    "dialog_wood_22"
+   ]
+  ],
+  "scaled_3x": "dialog_wood_144x144_3x.png"
+ },
+ "portrait_frame_48x48.png": {
+  "size": [
+   48,
+   48
+  ],
+  "margins_px": {
+   "left": 8,
+   "top": 8,
+   "right": 8,
+   "bottom": 8
+  },
+  "tiles": [
+   [
+    "portrait_frame_00",
+    "portrait_frame_01",
+    "portrait_frame_02"
+   ],
+   [
+    "portrait_frame_10",
+    "portrait_frame_11",
+    "portrait_frame_12"
+   ],
+   [
+    "portrait_frame_20",
+    "portrait_frame_21",
+    "portrait_frame_22"
+   ]
+  ],
+  "scaled_3x": "portrait_frame_144x144_3x.png"
+ },
+ "nameplate_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 4,
+   "top": 0,
+   "right": 4,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "nameplate_l",
+    "nameplate_m",
+    "nameplate_r"
+   ]
+  ],
+  "scaled_3x": "nameplate_144x48_3x.png"
+ },
+ "choice_bar_48x16.png": {
+  "size": [
+   48,
+   16
+  ],
+  "margins_px": {
+   "left": 3,
+   "top": 0,
+   "right": 3,
+   "bottom": 0
+  },
+  "tiles": [
+   [
+    "choice_bar_l",
+    "choice_bar_m",
+    "choice_bar_r"
+   ]
+  ],
+  "scaled_3x": "choice_bar_144x48_3x.png"
+ }
+}
